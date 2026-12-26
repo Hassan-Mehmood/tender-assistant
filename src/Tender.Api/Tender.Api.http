@@ -1,0 +1,4 @@
+@Tender.Api_HostAddress = http://localhost:5041
+
+### Is the app running and connected to the database?
+GET {{Tender.Api_HostAddress}}/api/health

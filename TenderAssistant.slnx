@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tender.Api/Tender.Api.csproj" />
+    <Project Path="src/Tender.Core/Tender.Core.csproj" />
+    <Project Path="src/Tender.Infrastructure/Tender.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Tender.Api.Tests/Tender.Api.Tests.csproj" />
+    <Project Path="tests/Tender.Core.Tests/Tender.Core.Tests.csproj" />
+  </Folder>
+</Solution>
